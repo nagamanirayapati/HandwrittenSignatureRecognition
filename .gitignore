@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+# ENV/
+# env/
+
+# OS files
+.DS_Store
+
+# PyCharm files
+.idea/
+
+# Output and temporary images
+dip_outputs/
+*_dip_binary.jpg
+*_dip_edges.jpg
+*_dip_gray.jpg
+*_dip_combined.jpg
+
+
+# Large dataset folders
+handwritten-signature-verification/data/
+# data/
+# forged/
+# real/
+
+# Trained models
+saved_models/
+# *.pth
+# *.pt
+# *.bin
+
+# Logs
+# *.log
