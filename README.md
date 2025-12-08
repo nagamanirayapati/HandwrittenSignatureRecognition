@@ -22,7 +22,26 @@ The workflow:
 3. **Classification**
    - Outputs whether the signature is **Real** or **Forged**
 
+📂 Dataset
 
+This project uses the Handwritten Signature Verification Dataset from Kaggle, which contains real and forged signatures for multiple individuals.
+
+The dataset includes:
+
+Real signatures
+
+Forged signatures
+
+Structured folders for training and testing
+
+You can download the dataset from Kaggle here:
+👉 https://www.kaggle.com/datasets/tienen/handwritten-signature-verification
+
+After downloading, place the dataset inside your project under:
+
+handwritten-signature-verification/data/
+
+The model uses this dataset for training and validating signature authenticity.
 
 ---
 
